@@ -1,11 +1,8 @@
-# textBayes Experiments
+# text Bayes
 
 This repository contains runnable experiment code for the paper **"Why Text Classification May Already Be Near-Optimal: A Bayes Error Perspective"**.
 
-The repo supports two reproducibility tracks:
-
-1. Recreate the paper plots from the numeric table bundled with the manuscript.
-2. Run lightweight class-conditional language-model experiments on local files or Hugging Face datasets.
+The repo supports running lightweight class-conditional language-model experiments on local files or Hugging Face datasets.
 
 The default executable model is an add-smoothed n-gram language model. It is fast enough for tests and provides the same experiment interface used for larger language models. GPT-2/LLaMA-style runs can be added behind the same `LanguageModel` interface in `language_models.py`.
 
